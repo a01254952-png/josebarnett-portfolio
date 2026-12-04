@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="José Luis Barnett — Mechatronics Engineering Portfolio">
+
+    <title>José Luis Barnett | Mechatronics Engineer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#home" class="logo">JB.</a>
+
+            <div class="nav-links">
+                <a href="#about" data-en="About Me" data-de="Über mich">About Me</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <a href="assets/documents/CV.pdf" class="cv-button" download>
+                Download CV ↗
+            </a>
+            <div class="language-switch">
+                <button id="lang-en" class="active" onclick="changeLanguage('en')">
+                    EN
+                </button>
+
+                <span>|</span>
+
+                <button id="lang-de" onclick="changeLanguage('de')">
+                    DE
+                </button>
+            </div>
+            
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about" class="about-section">
+
+    <div class="about-container">
+
+        <!-- LEFT: PERSONAL INFORMATION -->
+        <div class="about-content">
+
+            <span class="section-label"
+                  data-en="ABOUT ME"
+                  data-de="ÜBER MICH">
+                ABOUT ME
+            </span>
+
+            <h1>
+                José Luis<br>
+                <span>Barnett Gómez</span>
+            </h1>
+
+            <p class="about-intro">
+                <span data-en="A " data-de="Ich bin Student der ">A </span><strong class="highlight-degree" data-en="Mechatronics and Electrical Engineering" data-de="Mechatronik und Elektrotechnik">Mechatronics and Electrical Engineering</strong><span data-en=" student currently based in Zittau, Germany. I enjoy combining electronics, mechanical design and software to develop practical mechatronic systems, with a particular interest in robotics, automation and advanced engineering technologies." data-de=" und lebe derzeit in Zittau, Deutschland. Ich verbinde gerne Elektronik, mechanische Konstruktion und Software, um praktische mechatronische Systeme zu entwickeln. Besonders interessiere ich mich für Robotik, Automatisierung und moderne Ingenieurtechnologien."> student currently based in Zittau, Germany. I enjoy combining electronics, mechanical design and software to develop practical mechatronic systems, with a particular interest in robotics, automation and advanced engineering technologies.</span>
+            </p>
+
+            <div class="about-details">
+
+                <p class="internship-highlight"
+                   data-en="Currently looking for a mandatory internship starting in March 2027."
+                   data-de="Derzeit suche ich ein Pflichtpraktikum ab März 2027.">
+                    Currently looking for a mandatory internship starting in March 2027.
+                </p>
+
+                <p class="degree-description"
+                   data-en="German–Mexican double-degree student: Mechatronics Engineering at Tecnológico de Monterrey and Elektrotechnik at Hochschule Zittau/Görlitz."
+                   data-de="Deutsch-mexikanisches Doppelstudium: Mechatronik am Tecnológico de Monterrey und Elektrotechnik an der Hochschule Zittau/Görlitz.">
+                    German–Mexican double-degree student: Mechatronics Engineering at Tecnológico de Monterrey and Elektrotechnik at Hochschule Zittau/Görlitz.
+                </p>
+
+                <div class="university-logos">
+                    <img src="assets/images/tec-logo.png" alt="Tecnológico de Monterrey">
+                    <img src="assets/images/hszg-logo.png" alt="Hochschule Zittau/Görlitz">
+                </div>
+
+                <div class="about-location">
+                    <span>📍</span>
+                    <span data-en="Zittau, Saxony, Germany · Willing to relocate"
+                          data-de="Zittau, Sachsen, Deutschland · Umzugsbereit">
+                        Zittau, Saxony, Germany · Willing to relocate
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- LANGUAGES -->
+            <div class="languages-container">
+
+                <h3 data-en="Languages" data-de="Sprachen">
+                    Languages
+                </h3>
+
+                <div class="language-tags">
+
+                    <span class="language-tag">
+                        <strong>ES</strong>
+                        <span data-en="Spanish" data-de="Spanisch">Spanish</span>
+                        <small data-en="Native" data-de="Muttersprache">Native</small>
+                    </span>
+
+                    <span class="language-tag">
+                        <strong>EN</strong>
+                        <span data-en="English" data-de="Englisch">English</span>
+                        <small>C1</small>
+                    </span>
+
+                    <span class="language-tag">
+                        <strong>DE</strong>
+                        <span data-en="German" data-de="Deutsch">German</span>
+                        <small>B1</small>
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- BUTTONS -->
+            <div class="about-buttons">
+
+                <a href="#projects" class="btn-primary"
+                   data-en="Explore Projects ↗"
+                   data-de="Projekte ansehen ↗">
+                    Explore Projects ↗
+                </a>
+
+                <a href="#contact" class="btn-secondary"
+                   data-en="Contact Me"
+                   data-de="Kontakt">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT: LARGE PROFILE PHOTO -->
+        <div class="about-image-container">
+
+            <img
+                src="assets/images/profile.jpeg"
+                alt="José Luis Barnett Gómez - Mechatronics and Electrical Engineering Student"
+                class="about-profile-image">
+
+            <div class="about-image-decoration"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <section id="experience" class="experience-section">
+    <div class="experience-container">
+
+        <div class="section-heading">
+            <span class="section-label" data-en="CAREER" data-de="KARRIERE">CAREER</span>
+            <h2 data-en="Professional Experience" data-de="Berufliche Erfahrung">Professional Experience</h2>
+            <p data-en="My professional experience in industrial automation and engineering."
+               data-de="Meine berufliche Erfahrung in der industriellen Automatisierung und im Ingenieurwesen.">
+                My professional experience in industrial automation and engineering.
+            </p>
+        </div>
+
+        <div class="experience-timeline">
+            <div class="experience-item">
+
+                <div class="experience-marker"></div>
+
+                <div class="experience-card">
+
+                    <div class="experience-header">
+                        <div class="experience-company">
+                            <img src="assets/images/te-logo.png"
+                                 alt="TE Connectivity logo"
+                                 class="experience-logo">
+
+                            <div>
+                                <h3>TE Connectivity</h3>
+                                <span class="experience-company-description">
+                                    Aerospace, Defense and Marine
+                                </span>
+                            </div>
+                        </div>
+
+                        <span class="experience-date"
+                              data-en="Mar 2026 – Sep 2026"
+                              data-de="Mär. 2026 – Sep. 2026">
+                            Mar 2026 – Sep 2026
+                        </span>
+                    </div>
+
+                    <div class="experience-position">
+                        <h4 data-en="CO-OP/Intern – Automation and Maintenance"
+                            data-de="Praktikant – Automatisierung und Instandhaltung">
+                            Intern – Automation and Maintenance
+                        </h4>
+
+                        <span class="experience-location"
+                              data-en="Sonora, Mexico"
+                              data-de="Sonora, Mexiko">
+                            Sonora, Mexico
+                        </span>
+                    </div>
+
+                    <div class="experience-responsibilities">
+                        <h5 data-en="Key Responsibilities"
+                            data-de="Aufgaben und Verantwortlichkeiten">
+                            Key Responsibilities
+                        </h5>
+
+                        <ul>
+                            <li data-en="Integration and commissioning of automated production and inspection systems involving PLCs, HMIs, sensors, industrial robots, and Cognex and Keyence machine vision systems."
+                                data-de="Integration und Inbetriebnahme automatisierter Produktions- und Inspektionssysteme mit SPS, HMIs, Sensoren, Industrierobotern sowie Cognex- und Keyence-Bildverarbeitungssystemen.">
+                                Integration and commissioning of automated production and inspection systems involving PLCs, HMIs, sensors, industrial robots, and Cognex and Keyence machine vision systems.
+                            </li>
+
+                            <li data-en="Execution of functional tests, systematic troubleshooting, and verification of electrical, electronic, and software-based system components."
+                                data-de="Durchführung von Funktionsprüfungen, systematische Fehlersuche und Überprüfung elektrischer, elektronischer und softwarebasierter Systemkomponenten.">
+                                Execution of functional tests, systematic troubleshooting, and verification of electrical, electronic, and software-based system components.
+                            </li>
+
+                            <li data-en="Verification of communication between control and equipment components through industrial interfaces such as Modbus TCP and EtherNet/IP."
+                                data-de="Prüfung der Kommunikation zwischen Steuerungs- und Anlagenkomponenten über industrielle Schnittstellen wie Modbus TCP und EtherNet/IP.">
+                                Verification of communication between control and equipment components through industrial interfaces such as Modbus TCP and EtherNet/IP.
+                            </li>
+
+                            <li data-en="Collection, analysis, and documentation of technical test results and operational issues to support stable processes."
+                                data-de="Erfassung, Auswertung und Dokumentation technischer Prüfergebnisse sowie betrieblicher Probleme zur Unterstützung stabiler Prozesse.">
+                                Collection, analysis, and documentation of technical test results and operational issues to support stable processes.
+                            </li>
+
+                            <li data-en="Contribution to a cybersecurity project focused on identifying and technically documenting networked production equipment and its communication interfaces."
+                                data-de="Mitarbeit an einem Cybersicherheitsprojekt zur Identifizierung und technischen Dokumentation vernetzter Produktionsanlagen und ihrer Kommunikationsschnittstellen.">
+                                Contribution to a cybersecurity project focused on identifying and technically documenting networked production equipment and its communication interfaces.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-tags">
+                        <span>PLC / HMI</span>
+                        <span>Industrial Robotics</span>
+                        <span>Machine Vision</span>
+                        <span>Modbus TCP</span>
+                        <span>EtherNet/IP</span>
+                        <span>Troubleshooting</span>
+                        <span>Cybersecurity</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        <section id="projects" class="projects-section">
+
+    <div class="projects-container">
+
+        <div class="section-heading">
+            <span class="section-label" data-en="SELECTED WORK" data-de="AUSGEWÄHLTE PROJEKTE">SELECTED WORK</span>
+            <h2 data-en="Engineering Projects" data-de="Ingenieurprojekte">Engineering Projects</h2>
+            <p data-en="A collection of engineering work, technical challenges and practical solutions."
+               data-de="Eine Sammlung technischer Projekte, Herausforderungen und praktischer Lösungen.">
+                A collection of engineering work, technical challenges and practical solutions.
+            </p>
+        </div>
+
+
+        <!-- PROJECT 01: KEYENCE ROBOT INSPECTION -->
+        <article class="project-layout">
+
+            <div class="project-gallery">
+
+                <div class="project-hero">
+                    <video autoplay muted loop playsinline preload="auto" poster="assets/images/project01-cover.jpg">
+                        <source src="assets/videos/project01-main.mp4" type="video/mp4">
+                        Your browser does not support HTML5 video.
+                    </video>
+                </div>
+
+                <div class="project-gallery-grid project01-gallery">
+
+                    <img src="assets/images/project01-01.jpeg" alt="Project image 1">
+
+                    <img src="assets/images/project01-02.jpeg" alt="Project image 2">
+
+                    <img src="assets/images/project01-03.jpeg" alt="Project image 3">
+
+                    <img src="assets/images/project01-04.jpg" alt="Project image 4">
+
+                </div>
+
+            </div>
+
+            <div class="project-description">
+
+                <div class="project-meta">
+                    PROJECT 01 <span>JUL – SEP 2026</span>
+                </div>
+
+                <div class="project-award">
+                    <span class="award-icon">🏆</span>
+                    <span>TE World Robocup 2026</span>
+                    <span class="award-position">3rd Place</span>
+                </div>
+
+                <h3 data-en="Robotic Vision and Quality Inspection of Electrical Contacts"
+                    data-de="Robotergestützte Bildverarbeitung und Qualitätsprüfung elektrischer Kontakte">
+                    Robotic Vision and Quality Inspection of Electrical Contacts
+                </h3>
+
+                <p data-en="Integration of an automated inspection system combining an Epson VT6 industrial robot, Cognex 3800 camera, Keyence KV-X500 PLC and XT-060 measurement system through EtherNet/IP."
+                   data-de="Integration eines automatisierten Inspektionssystems mit einem Epson VT6 Industrieroboter, einer Cognex 3800 Kamera, einer Keyence KV-X500 SPS und einem XT-060 Messsystem über EtherNet/IP.">
+                    Integration of an automated inspection system combining an Epson VT6 industrial robot, Cognex 3800 camera, Keyence KV-X500 PLC and XT-060 measurement system through EtherNet/IP.
+                </p>
+
+                <p data-en="Commissioning and functional testing of communication between robotics, machine vision and control systems. Validation of automated detection to verify the position and number of electrical contacts."
+                   data-de="Inbetriebnahme und Funktionsprüfung der Kommunikation zwischen Robotik, Bildverarbeitung und Steuerungssystemen. Validierung der automatisierten Erkennung zur Überprüfung der Position und Anzahl elektrischer Kontakte.">
+                    Commissioning and functional testing of communication between robotics, machine vision and control systems. Validation of automated detection to verify the position and number of electrical contacts.
+                </p>
+
+                <div class="project-tags">
+                    <span>Epson VT6</span>
+                    <span>Cognex</span>
+                    <span>Keyence</span>
+                    <span>EtherNet/IP</span>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PROJECT 02: DRONE -->
+        <article class="project-layout reverse drone-project">
+
+            <!-- LEFT COLUMN: DESCRIPTION -->
+            <div class="project-description">
+
+                <div class="project-meta">
+                    PROJECT 02 <span>JAN – JUN 2026</span>
+                </div>
+
+                <h3 data-en="Real-Time Digital Twin for Drone Monitoring and Data Analysis"
+                    data-de="Echtzeit-Digital-Twin zur Überwachung und Datenanalyse eines Drohnensystems">
+                    Real-Time Digital Twin for Drone Monitoring and Data Analysis
+                </h3>
+
+                <p data-en="Development of a Python application for processing and visualizing real-time drone telemetry in a three-dimensional environment."
+                data-de="Entwicklung einer Python-Anwendung zur Verarbeitung und Visualisierung von Drohnentelemetriedaten in Echtzeit in einer dreidimensionalen Umgebung.">
+                    Development of a Python application for processing and visualizing real-time drone telemetry in a three-dimensional environment.
+                </p>
+
+                <p data-en="Monitoring and analysis of motor speed, torque, battery voltage, current and flight angles. MATLAB/Simulink simulations were used to investigate system behavior and control strategies."
+                data-de="Überwachung und Analyse von Motordrehzahl, Drehmoment, Batteriespannung, Strom und Flugwinkeln. MATLAB/Simulink-Simulationen dienten zur Untersuchung des Systemverhaltens und möglicher Regelungsstrategien.">
+                    Monitoring and analysis of motor speed, torque, battery voltage, current and flight angles.
+                    MATLAB/Simulink simulations were used to investigate system behavior and control strategies.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>MATLAB</span>
+                    <span>Simulink</span>
+                    <span>CAD</span>
+                </div>
+
+                <!-- THREE SMALL IMAGES -->
+                <div class="project-gallery-grid drone-gallery">
+
+                    <img src="assets/images/project02-01.jpeg" alt="Drone project image 1">
+
+                    <img src="assets/images/project02-02.png" alt="Drone telemetry analysis">
+
+                    <img src="assets/images/project02-03.png" alt="Drone project image 3">
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT COLUMN: MAIN VISUALS -->
+            <div class="project-gallery">
+
+                <!-- MAIN CAD -->
+                <div class="project-hero drone-cad">
+                    <model-viewer
+                        src="assets/models/project02.glb"
+                        alt="Interactive 3D drone model"
+                        camera-controls
+                        auto-rotate
+                        shadow-intensity="1"
+                        exposure="1">
+                    </model-viewer>
+                </div>
+
+                <!-- MAIN VIDEO -->
+                <div class="project-hero drone-video">
+                    <video autoplay muted loop playsinline preload="auto"
+                        poster="assets/images/project02-cover.jpg">
+                        <source src="assets/videos/project02-main.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- PROJECT 03: JANOME -->
+        <article class="project-layout janome-project">
+
+            <div class="project-gallery janome-gallery">
+
+                <div class="janome-media-box">
+                    <video autoplay muted loop playsinline preload="auto"
+                        poster="assets/images/project05-video-cover.jpg">
+                        <source src="assets/videos/project05-main.mp4" type="video/mp4">
+                        Your browser does not support HTML5 video.
+                    </video>
+                </div>
+
+                <div class="janome-media-box">
+                    <img src="assets/images/project05-01.jpeg"
+                        alt="Janome robotic testing system">
+                </div>
+
+            </div>
+
+            <div class="project-description">
+
+                <div class="project-meta">
+                    PROJECT 03 <span>MAY – JUL 2026</span>
+                </div>
+
+                <div class="project-highlight">
+                    <span>⚡</span>
+                    <span data-en="HIGH-PRIORITY PRODUCTION PROJECT | 24/7 OPERATION"
+                        data-de="HOCHPRIORISIERTES PRODUKTIONSPROJEKT | 24/7-BETRIEB">
+                        HIGH-PRIORITY PRODUCTION PROJECT | 24/7 OPERATION
+                    </span>
+                </div>
+
+                <h3 data-en="Robotic Electromechanical Testing of Connector Chambers"
+                    data-de="Robotergestützte elektromechanische Prüfung von Steckverbinderkammern">
+                    Robotic Electromechanical Testing of Connector Chambers
+                </h3>
+
+                <p data-en="Integration of a three-axis Janome JR2300N robot with a CKD electromechanical testing mechanism."
+                data-de="Integration eines dreiachsigen Janome JR2300N Roboters mit einem elektromechaniker Prüfmechanismus von CKD.">
+                    Integration of a three-axis Janome JR2300N robot with a CKD pneumatic testing mechanism.
+                </p>
+
+                <p data-en="Support during commissioning and functional validation of an automated electromechanical testing system."
+                data-de="Unterstützung bei der Inbetriebnahme und Funktionsvalidierung eines automatisierten elektromechanischen Prüfsystems.">
+                    Support during commissioning and functional validation of an automated electromechanical testing system.
+                </p>
+
+                <div class="project-tags">
+                    <span>Janome JR2300N</span>
+                    <span>CKD</span>
+                    <span>Integration</span>
+                    <span>Testing</span>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- PROJECT 04: TMS -->
+        <article class="project-layout">
+
+            <div class="project-gallery tms-gallery">
+
+                <!-- MAIN VERTICAL VIDEO -->
+                <div class="tms-video-container">
+                    <video id="tms-main-video"
+                        autoplay
+                        muted
+                        loop
+                        playsinline
+                        preload="auto">
+                        <source src="assets/videos/project03-main.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- TWO SMALL IMAGES -->
+                <div class="project-gallery-grid tms-thumbnails">
+
+                    <img src="assets/images/project03-01.jpeg"
+                        alt="TMS cable inspection system">
+
+                    <img src="assets/images/project03-02.jpeg"
+                        alt="Cognex inspection process">
+
+                </div>
+
+            </div>
+
+            <div class="project-description">
+
+                <div class="project-meta">
+                    PROJECT 04 <span>APR – MAY 2026</span>
+                </div>
+
+                <h3 data-en="Automated Vision Inspection for TMS Cable Harness Testing"
+                    data-de="Automatisierte Bildverarbeitung für die TMS-Kabelsatzprüfung">
+                    Automated Vision Inspection for TMS Cable Harness Testing
+                </h3>
+
+                <p data-en="Integration of a Cognex In-Sight 2800 camera with a Delta HMI through Modbus TCP to develop automated inspection workflows."
+                data-de="Integration einer Cognex In-Sight 2800 Kamera mit einer Delta SPS und einem HMI über Modbus TCP zur Entwicklung automatisierter Prüfabläufe.">
+                    Integration of a Cognex In-Sight 2800 camera with a Delta PLC and HMI through Modbus TCP to develop automated inspection workflows.
+                </p>
+
+                <p data-en="Implementation and testing of inspection routines for approximately 50 product variants, including communication verification between the vision system, PLC and HMI."
+                data-de="Implementierung und Prüfung von Inspektionsabläufen für etwa 50 Produktvarianten, einschließlich der Überprüfung der Kommunikation zwischen Bildverarbeitungssystem, SPS und HMI.">
+                    Implementation and testing of inspection routines for approximately 50 product variants, including communication verification between the vision system, PLC and HMI.
+                </p>
+
+                <div class="project-tags">
+                    <span>Cognex</span>
+                    <span>Delta PLC</span>
+                    <span>Modbus TCP</span>
+                    <span>HMI</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 05: MIR -->
+        <article class="project-layout reverse mir-project">
+
+            <div class="project-gallery mir-gallery">
+
+                <div class="mir-media-box">
+                    <video autoplay muted loop playsinline preload="auto"
+                        poster="assets/images/project04-video-cover.jpg">
+                        <source src="assets/videos/project04-main.mp4" type="video/mp4">
+                        Your browser does not support HTML5 video.
+                    </video>
+                </div>
+
+                <div class="mir-media-box">
+                    <img src="assets/images/project04-01.jpeg"
+                        alt="MiR autonomous mobile robot">
+                </div>
+
+            </div>
+
+            <div class="project-description">
+
+                <div class="project-meta">
+                    PROJECT 05 <span>MAR – SEP 2026</span>
+                </div>
+
+                <h3 data-en="Digital Intralogistics and Autonomous Mobile Robotics"
+                    data-de="Digitale Intralogistik und autonome mobile Robotik">
+                    Digital Intralogistics and Autonomous Mobile Robotics
+                </h3>
+
+                <p data-en="Setup and optimization of autonomous MiR robot transport routes for material supply to production lines."
+                data-de="Einrichtung und Optimierung autonomer Transportwege für MiR-Roboter zur Materialversorgung von Produktionslinien.">
+                    Setup and optimization of autonomous MiR robot transport routes for material supply to production lines.
+                </p>
+
+                <p data-en="Analysis of operational data, route times, battery consumption and error reports to evaluate system performance and reliability."
+                data-de="Analyse von Betriebsdaten, Fahrzeiten, Batterieverbrauch und Fehlerberichten zur Bewertung der Systemleistung und Zuverlässigkeit.">
+                    Analysis of operational data, route times, battery consumption and error reports to evaluate system performance and reliability.
+                </p>
+
+                <div class="project-tags">
+                    <span>MiR Robots</span>
+                    <span>Navigation</span>
+                    <span>Data Analysis</span>
+                </div>
+
+            </div>
+        </article>
+
+
+
+        <!-- PROJECT 06: SMART HOME -->
+        <article class="project-layout reverse smart-home-project">
+
+            <div class="project-gallery smart-home-gallery">
+
+                <div class="project-hero smart-home-cad">
+                    <model-viewer
+                        src="assets/models/project06.glb"
+                        alt="3D smart home model"
+                        camera-controls
+                        auto-rotate
+                        shadow-intensity="1">
+                    </model-viewer>
+                </div>
+
+                <div class="smart-home-thumbnails">
+                    <img src="assets/images/project06-01.png"
+                        alt="Smart home prototype">
+
+                    <img src="assets/images/project06-04.png"
+                        alt="Smart home electronics">
+
+                    <img src="assets/images/project06-03.png"
+                        alt="Smart home project detail">
+
+                    <img src="assets/images/project06-02.png"
+                        alt="Smart home project detail">
+                </div>
+
+            </div>
+
+            <div class="project-description">
+
+                <div class="project-meta">
+                    PROJECT 06 <span>AUG – DEC 2025</span>
+                </div>
+
+                <h3 data-en="PLC-Based Control and Automation of a Smart Home Prototype"
+                    data-de="SPS-basierte Steuerung und Automatisierung eines Smart-Home-Prototyps">
+                    PLC-Based Control and Automation of a Smart Home Prototype
+                </h3>
+
+                <p data-en="Design of custom PCBs using Proteus and a mini CNC machine, combined with low-level programming of a PIC18F25K42 microcontroller."
+                data-de="Entwurf kundenspezifischer Leiterplatten mit Proteus und einer Mini-CNC-Maschine sowie hardwarenahe Programmierung eines PIC18F25K42 Mikrocontrollers.">
+                    Design of custom PCBs using Proteus and a mini CNC machine, combined with low-level programming of a PIC18F25K42 microcontroller.
+                </p>
+
+                <p data-en="Integration of ESP32 and Siemens S7-1200 PLC for communication and automated control of electrical components. Implementation of PID control, hardware testing and soldering."
+                data-de="Integration eines ESP32 und einer Siemens S7-1200 SPS zur Kommunikation und automatisierten Steuerung elektrischer Komponenten. Implementierung einer PID-Regelung, Hardwaretests und Lötarbeiten.">
+                    Integration of ESP32 and Siemens S7-1200 PLC for communication and automated control of electrical components. Implementation of PID control, hardware testing and soldering.
+                </p>
+
+                <div class="project-tags">
+                    <span>ESP32</span>
+                    <span>Siemens S7-1200</span>
+                    <span>Proteus</span>
+                    <span>PCB Design</span>
+                    <span>PID Control</span>
+                </div>
+
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+</script>
+
+        <section id="skills" class="skills-section">
+
+    <div class="section-heading">
+
+        <span class="section-label"
+              data-en="TECHNICAL EXPERTISE"
+              data-de="TECHNISCHE KOMPETENZEN">
+
+            TECHNICAL EXPERTISE
+
+        </span>
+
+        <h2 data-en="Technical Skills"
+            data-de="Technische Fähigkeiten">
+
+            Technical Skills
+
+        </h2>
+
+        <p data-en="A multidisciplinary engineering skill set combining automation, robotics, programming, electronics and data analysis."
+           data-de="Ein interdisziplinäres technisches Kompetenzprofil mit Schwerpunkt auf Automatisierung, Robotik, Programmierung, Elektronik und Datenanalyse.">
+
+            A multidisciplinary engineering skill set combining
+            automation, robotics, programming, electronics and data analysis.
+
+        </p>
+
+    </div>
+
+
+    <div class="skills-grid">
+
+
+        <!-- SKILL 01 -->
+
+        <article class="skill-card">
+
+            <div class="skill-card-header">
+
+                <span class="skill-number">01</span>
+
+                <span class="skill-icon">⚙</span>
+
+            </div>
+
+            <h3 data-en="Automation & Control"
+                data-de="Automatisierung & Steuerung">
+
+                Automation & Control
+
+            </h3>
+
+            <p data-en="PLC programming, industrial automation and control systems."
+               data-de="SPS-Programmierung, industrielle Automatisierung und Steuerungssysteme.">
+
+                PLC programming, industrial automation
+                and control systems.
+
+            </p>
+
+            <div class="skill-tags">
+
+                <span>Siemens TIA Portal</span>
+                <span>Siemens S7-1200</span>
+                <span>CODESYS</span>
+                <span>Delta ISPSoft</span>
+                <span>Keyence KV STUDIO</span>
+                <span>PID Control</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- SKILL 02 -->
+
+        <article class="skill-card">
+
+            <div class="skill-card-header">
+
+                <span class="skill-number">02</span>
+
+                <span class="skill-icon">◈</span>
+
+            </div>
+
+            <h3 data-en="Robotics & Machine Vision"
+                data-de="Robotik & Bildverarbeitung">
+
+                Robotics & Machine Vision
+
+            </h3>
+
+            <p data-en="Industrial robotics, autonomous mobile robots, machine vision and sensor integration."
+               data-de="Industrierobotik, autonome mobile Roboter, Bildverarbeitung und Sensorintegration.">
+
+                Industrial robotics, autonomous mobile robots,
+                machine vision and sensor integration.
+
+            </p>
+
+            <div class="skill-tags">
+
+                <span>Epson VT6</span>
+                <span>Janome JR2300N</span>
+                <span>MiR Robots</span>
+                <span>Universal Robots</span>
+                <span>RobotStudio</span>
+                <span>Cognex Cameras</span>
+                <span>Keyence Vision</span>
+                <span>OpenCV</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- SKILL 03 -->
+
+        <article class="skill-card">
+
+            <div class="skill-card-header">
+
+                <span class="skill-number">03</span>
+
+                <span class="skill-icon">&lt;/&gt;</span>
+
+            </div>
+
+            <h3 data-en="Programming & Development"
+                data-de="Programmierung & Entwicklung">
+
+                Programming & Development
+
+            </h3>
+
+            <p data-en="Software development, embedded programming and version control."
+               data-de="Softwareentwicklung, hardwarenahe Programmierung und Versionsverwaltung.">
+
+                Software development, embedded programming
+                and version control.
+
+            </p>
+
+            <div class="skill-tags">
+
+                <span>Python</span>
+                <span>C / C++</span>
+                <span>HTML</span>
+                <span>SQL</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Jupyter Notebook</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- SKILL 04 -->
+
+        <article class="skill-card">
+
+            <div class="skill-card-header">
+
+                <span class="skill-number">04</span>
+
+                <span class="skill-icon">⌘</span>
+
+            </div>
+
+            <h3 data-en="CAD & Engineering Design"
+                data-de="CAD & Konstruktion">
+
+                CAD & Engineering Design
+
+            </h3>
+
+            <p data-en="Mechanical design, 3D modeling, electronic design and technical development."
+               data-de="Mechanische Konstruktion, 3D-Modellierung, Elektronikentwicklung und technische Auslegung.">
+
+                Mechanical design, 3D modeling,
+                electronic design and technical development.
+
+            </p>
+
+            <div class="skill-tags">
+
+                <span>SolidWorks (CSWA)</span>
+                <span>Proteus</span>
+                <span>KiCad</span>
+                <span>LTspice</span>
+                <span>3D Modeling</span>
+                <span>PCB Design</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- SKILL 05 -->
+
+        <article class="skill-card">
+
+            <div class="skill-card-header">
+
+                <span class="skill-number">05</span>
+
+                <span class="skill-icon">⌁</span>
+
+            </div>
+
+            <h3 data-en="Electronics & Embedded Systems"
+                data-de="Elektronik & Embedded Systems">
+
+                Electronics & Embedded Systems
+
+            </h3>
+
+            <p data-en="Electronic circuits, microcontrollers, hardware integration and measurement techniques."
+               data-de="Elektronische Schaltungen, Mikrocontroller, Hardwareintegration und Messtechnik.">
+
+                Electronic circuits, microcontrollers,
+                hardware integration and measurement techniques.
+
+            </p>
+
+            <div class="skill-tags">
+
+                <span>ESP32</span>
+                <span>Raspberry Pi</span>
+                <span>PIC18F25K42</span>
+                <span>PCB Design</span>
+                <span>Soldering</span>
+                <span>Oscilloscopes</span>
+                <span>Current Sensors</span>
+                <span>Measurement Systems</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- SKILL 06 -->
+
+        <article class="skill-card">
+
+            <div class="skill-card-header">
+
+                <span class="skill-number">06</span>
+
+                <span class="skill-icon">✓</span>
+
+            </div>
+
+            <h3 data-en="Testing & Validation"
+                data-de="Prüfung & Validierung">
+
+                Testing & Validation
+
+            </h3>
+
+            <p data-en="Functional testing, automated inspection, troubleshooting and system validation."
+               data-de="Funktionstests, automatisierte Inspektion, Fehlersuche und Systemvalidierung.">
+
+                Functional testing, automated inspection,
+                troubleshooting and system validation.
+
+            </p>
+
+            <div class="skill-tags">
+
+                <span>Functional Testing</span>
+                <span>System Validation</span>
+                <span>Troubleshooting</span>
+                <span>Automated Inspection</span>
+                <span>Process Monitoring</span>
+                <span>Technical Documentation</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- SKILL 07 -->
+
+        <article class="skill-card">
+
+            <div class="skill-card-header">
+
+                <span class="skill-number">07</span>
+
+                <span class="skill-icon">⇄</span>
+
+            </div>
+
+            <h3 data-en="Industrial Communication"
+                data-de="Industrielle Kommunikation">
+
+                Industrial Communication
+
+            </h3>
+
+            <p data-en="Industrial communication protocols, network integration and system interfaces."
+               data-de="Industrielle Kommunikationsprotokolle, Netzwerkintegration und Systemschnittstellen.">
+
+                Industrial communication protocols,
+                network integration and system interfaces.
+
+            </p>
+
+            <div class="skill-tags">
+
+                <span>Modbus TCP</span>
+                <span>EtherNet/IP</span>
+                <span>MQTT</span>
+                <span>Wi-Fi</span>
+                <span>System Integration</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- SKILL 08 -->
+
+        <article class="skill-card">
+
+            <div class="skill-card-header">
+
+                <span class="skill-number">08</span>
+
+                <span class="skill-icon">▥</span>
+
+            </div>
+
+            <h3 data-en="Data Analysis & Simulation"
+                data-de="Datenanalyse & Simulation">
+
+                Data Analysis & Simulation
+
+            </h3>
+
+            <p data-en="Statistical analysis, engineering simulations, data visualization and process optimization."
+               data-de="Statistische Auswertung, technische Simulationen, Datenvisualisierung und Prozessoptimierung.">
+
+                Statistical analysis, engineering simulations,
+                data visualization and process optimization.
+
+            </p>
+
+            <div class="skill-tags">
+
+                <span>MATLAB</span>
+                <span>Simulink</span>
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Matplotlib</span>
+                <span>Minitab</span>
+                <span>Excel</span>
+                <span>Power BI</span>
+                <span>LabVIEW</span>
+
+            </div>
+
+        </article>
+
+
+        <!-- SKILL 09 -->
+
+        <article class="skill-card">
+
+            <div class="skill-card-header">
+
+                <span class="skill-number">09</span>
+
+                <span class="skill-icon">✈</span>
+
+            </div>
+
+            <h3 data-en="UAV Systems & Manufacturing"
+                data-de="UAV-Systeme & Fertigung">
+
+                UAV Systems & Manufacturing
+
+            </h3>
+
+            <p data-en="Drone system monitoring, flight parameter analysis, manufacturing processes and production optimization."
+               data-de="Überwachung von Drohnensystemen, Analyse von Flugparametern, Fertigungsprozesse und Produktionsoptimierung.">
+
+                Drone system monitoring, flight parameter analysis,
+                manufacturing processes and production optimization.
+
+            </p>
+
+            <div class="skill-tags">
+
+                <span>Telemetry Monitoring</span>
+                <span>Flight Dynamics</span>
+                <span>Flight Parameter Analysis</span>
+                <span>Automated Production</span>
+                <span>Process Optimization</span>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+
+    <!-- CERTIFICATIONS -->
+
+    <div class="certifications-section">
+
+        <div class="certifications-heading">
+
+            <span class="section-label"
+                  data-en="PROFESSIONAL DEVELOPMENT"
+                  data-de="BERUFLICHE WEITERBILDUNG">
+
+                PROFESSIONAL DEVELOPMENT
+
+            </span>
+
+            <h2 data-en="Certifications"
+                data-de="Zertifizierungen">
+
+                Certifications
+
+            </h2>
+
+        </div>
+
+
+        <div class="certifications-list">
+
+
+            <div class="certification-card">
+
+                <div class="certification-icon">✓</div>
+
+                <div>
+
+                    <h3>Certified SOLIDWORKS Associate (CSWA)</h3>
+
+                    <p data-en="Dassault Systèmes"
+                       data-de="Dassault Systèmes">
+
+                        Dassault Systèmes
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="certification-card">
+
+                <div class="certification-icon">✓</div>
+
+                <div>
+
+                    <h3>Universal Robots Academy</h3>
+
+                    <p>
+                        e-Series Pro Application & Core Tracks
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="certification-card">
+
+                <div class="certification-icon">✓</div>
+
+                <div>
+
+                    <h3>Mobile Industrial Robots Academy</h3>
+
+                    <p>
+                        Mission Programming & Personnel Safety
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- ADDITIONAL TOOLS -->
+
+    <div class="additional-tools">
+
+        <h3 data-en="Additional Tools"
+            data-de="Weitere Werkzeuge">
+
+            Additional Tools
+
+        </h3>
+
+        <div class="additional-tools-list">
+
+            <span>Microsoft Word</span>
+            <span>Microsoft Excel</span>
+            <span>Microsoft PowerPoint</span>
+            <span>GitHub</span>
+            <span>Jupyter</span>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+        <section id="contact" class="contact-section">
+
+    <div class="section-heading">
+
+        <span class="section-label"
+              data-en="GET IN TOUCH"
+              data-de="KONTAKT AUFNEHMEN">
+
+            GET IN TOUCH
+
+        </span>
+
+        <h2 data-en="Let's Connect"
+            data-de="Lass uns in Kontakt treten">
+
+            Let's Connect
+
+        </h2>
+
+        <p data-en="Interested in collaborating or discussing engineering opportunities? Feel free to get in touch."
+           data-de="Du interessierst dich für eine Zusammenarbeit oder möchtest über berufliche Möglichkeiten sprechen? Kontaktiere mich gerne.">
+
+            Interested in collaborating or discussing engineering
+            opportunities? Feel free to get in touch.
+
+        </p>
+
+    </div>
+
+
+    <div class="contact-container">
+
+
+        <!-- CONTACT INTRODUCTION -->
+
+        <div class="contact-intro">
+
+            <span class="contact-label"
+                  data-en="CONTACT INFORMATION"
+                  data-de="KONTAKTINFORMATIONEN">
+
+                CONTACT INFORMATION
+
+            </span>
+
+            <h3>José Luis Barnett Gómez</h3>
+
+            <p class="contact-profession"
+               data-en="Electrical Engineering & Mechatronics Engineering Student"
+               data-de="Student der Elektrotechnik und Mechatronik">
+
+                Electrical Engineering & Mechatronics Engineering Student
+
+            </p>
+
+            <p class="contact-description"
+               data-en="Based in Zittau, Germany. Open to engineering internships and professional opportunities."
+               data-de="Standort: Zittau, Deutschland. Offen für technische Praktika und berufliche Möglichkeiten.">
+
+                Based in Zittau, Germany. Open to engineering
+                internships and professional opportunities.
+
+            </p>
+
+        </div>
+
+
+        <!-- CONTACT DETAILS -->
+
+        <div class="contact-details">
+
+
+            <!-- LOCATION -->
+
+            <div class="contact-item">
+
+                <div class="contact-icon">
+                    <span>⌖</span>
+                </div>
+
+                <div>
+
+                    <span class="contact-item-label"
+                          data-en="LOCATION"
+                          data-de="STANDORT">
+
+                        LOCATION
+
+                    </span>
+
+                    <p>Zittau, Saxony, Germany</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PHONE -->
+
+            <a href="tel:+4915907982307"
+               class="contact-item contact-link">
+
+                <div class="contact-icon">
+                    <span>☎</span>
+                </div>
+
+                <div>
+
+                    <span class="contact-item-label"
+                          data-en="PHONE"
+                          data-de="TELEFON">
+
+                        PHONE
+
+                    </span>
+
+                    <p>+49 159 07982307</p>
+
+                </div>
+
+                <span class="contact-arrow">↗</span>
+
+            </a>
+
+
+            <!-- EMAIL -->
+
+            <a href="mailto:jlbarnett5@icloud.com"
+               class="contact-item contact-link">
+
+                <div class="contact-icon">
+                    <span>✉</span>
+                </div>
+
+                <div>
+
+                    <span class="contact-item-label"
+                          data-en="EMAIL"
+                          data-de="E-MAIL">
+
+                        EMAIL
+
+                    </span>
+
+                    <p>jlbarnett5@icloud.com</p>
+
+                </div>
+
+                <span class="contact-arrow">↗</span>
+
+            </a>
+
+
+            <!-- LINKEDIN -->
+
+            <a href="https://www.linkedin.com/in/josé-luis-barnett-gómez-4b5396385"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-item contact-link">
+
+                <div class="contact-icon linkedin-icon">
+
+                    <svg viewBox="0 0 24 24"
+                         xmlns="http://www.w3.org/2000/svg"
+                         aria-label="LinkedIn logo">
+
+                        <path d="M5.2 3.5a2.1 2.1 0 1 1 0 4.2
+                        2.1 2.1 0 0 1 0-4.2ZM3.4 9h3.6v11.5H3.4V9Zm5.8
+                        0h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9
+                        3.7 0 4.4 2.4 4.4 5.5v6.3h-3.6v-5.6
+                        c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1
+                        2.8v5.7H9.2V9Z"
+                        fill="currentColor"/>
+
+                    </svg>
+
+                </div>
+
+                <div>
+
+                    <span class="contact-item-label">
+                        LINKEDIN
+                    </span>
+
+                    <p data-en="Professional Profile"
+                       data-de="Berufliches Profil">
+
+                        Professional Profile
+
+                    </p>
+
+                </div>
+
+                <span class="contact-arrow">↗</span>
+
+            </a>
+
+
+        </div>
+
+
+        <!-- EMAIL BUTTON -->
+
+        <div class="contact-action">
+
+            <a href="mailto:jlbarnett5@icloud.com"
+               class="primary-button"
+               data-en="Send me an email ↗"
+               data-de="E-Mail senden ↗">
+
+                Send me an email ↗
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 José Luis Barnett</p>
+    </footer>
+
+</body>
+</html>
